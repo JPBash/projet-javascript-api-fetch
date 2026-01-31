@@ -1,0 +1,15 @@
+{
+  "name": "projet-javascript-api-fetch",
+  "version": "1.0.0",
+  "description": "Exercice 2.5 - Récupérer et afficher des données depuis une API",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["fetch", "api", "async", "javascript"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
